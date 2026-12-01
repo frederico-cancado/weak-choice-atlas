@@ -1749,10 +1749,10 @@
       "definition": "Every subgroup of a free group is free.",
       "base_theory": "ZF",
       "howard_rubin_reference": "68",
-      "status": "candidate",
-      "notes": "Stronger basis-specific Nielsen–Schreier statements must be separate.",
+      "status": "preprint-supported ZF equivalence with AC",
+      "notes": "The ambient free group may have any set of generators. Full choice gives a free basis for every subgroup, and Howard derived choice for families of finite sets from this ordinary statement. The December 2026 preprint derives full choice already from the restriction to normal subgroups, using an ordinary free basis. Earlier equivalences imposed extra conditions on the basis.",
       "definition_review": "Checked against the cited definition catalogue or source; parameterized entries are editorial templates.",
-      "relation_review": "No implication/nonimplication edge audited in this catalogue; anchor classification is provided only where explicitly marked.",
+      "relation_review": "The classical implications have published sources. The reverse implication to AC is a preliminary ZF result in the recent-research layer.",
       "source_locators": {},
       "node_kind": "specific_statement",
       "catalogue_status": "draft_inventory",
@@ -1760,21 +1760,35 @@
       "definition_evidence": [
         {
           "source_id": "Howard85",
-          "locator": ""
+          "locator": "Opening formulation of NS, p. 458"
         }
       ],
       "ac_classification": {
-        "kind": "open",
-        "source_url": "https://arxiv.org/html/2501.18306v1",
-        "source_title": "Linton et al., The theory of one-relator groups: history and recent progress (2025)",
-        "locator": "Section 1.2.3, footnote 11 immediately before Theorem 1.2.5",
-        "note": "AC implies Nielsen–Schreier; the converse over pure ZF is reported open. Do not substitute the stronger Nielsen-basis formulation.",
-        "review": "The cited 2025 primary survey explicitly reports this open; the bounded current search found no resolution.",
-        "layer": "standard",
+        "kind": "equivalent",
+        "label": "Equivalent to AC · preprint",
+        "source_url": "https://github.com/frederico-cancado/AC-zoo-results/blob/5de22fd6e142abc5d30b7397398cb6e9c7599b78/articles/2026-12-01-nielsen-schreier/Nielsen-Schreier-and-Choice-preprint.pdf",
+        "source_title": "Nielsen–Schreier and the axiom of choice over ZF (preprint v1, 2026)",
+        "locator": "pp. 1–2, theorem and proof from a normal subgroup basis; p. 3, classical converse",
+        "note": "AC implies ordinary Nielsen–Schreier classically. The preprint derives the reverse implication over ZF, even for normal subgroups. Linton and Nyberg-Brodda reported the question open in 2025.",
+        "review": "Preprint v1, prepared and checked with Codex. External peer review and publication priority remain unconfirmed.",
+        "layer": "recent",
         "base": "ZF",
-        "checked_at": "2026-10-08"
+        "checked_at": "2026-12-01",
+        "supporting_sources": [
+          {
+            "url": "https://doi.org/10.17863/CAM.16244",
+            "title": "Kleppmann, Free groups and the axiom of choice",
+            "locator": "Theorem 4.11 (AC implies NS); §5.3, p. 52 (historical question)"
+          }
+        ]
       },
-      "graph_visibility": "hidden"
+      "graph_visibility": "hidden",
+      "history_evidence": [
+        {
+          "source_id": "AC_STATUS_nielsen_schreier",
+          "locator": "§1.2.3, p. 19, footnote 11, immediately before Theorem 1.2.5"
+        }
+      ]
     },
     {
       "id": "dependent_multiple_choice",
@@ -3912,11 +3926,11 @@
       "review": "Source passage checked; any restriction or elementary deduction is stated explicitly."
     },
     "AC_STATUS_nielsen_schreier": {
-      "title": "Linton et al., The theory of one-relator groups: history and recent progress (2025)",
+      "title": "Marco Linton and Carl-Fredrik Nyberg-Brodda (2025), The theory of one-relator groups: history and recent progress",
       "url": "https://arxiv.org/html/2501.18306v1",
       "source_type": "classification_reference",
-      "role": "AC implies Nielsen–Schreier; the converse over pure ZF is reported open. Do not substitute the stronger Nielsen-basis formulation.",
-      "review": "The cited 2025 primary survey explicitly reports this open; the bounded current search found no resolution."
+      "role": "Historical account of the status of ordinary Nielsen–Schreier in 2025.",
+      "review": "Section 1.2.3, footnote 11 on p. 19 describes the converse to AC ⇒ NS as open at the time of publication."
     },
     "TRUSS1978": {
       "title": "Truss, The axiom of choice for linearly ordered families (1978)",
@@ -4203,6 +4217,25 @@
       "access": "Complete local article and supporting proofs inspected",
       "review": "Preliminary preprint with internal AI-assisted mathematical audits. Not externally peer-reviewed or formally verified; no historical novelty claim is made.",
       "role": "Pure-ZF separation of existence from conditional uniqueness, together with finite-choice and finite-group compactness results."
+    },
+    "Kleppmann2015": {
+      "title": "Free groups and the axiom of choice",
+      "authors": [
+        "Philipp Kleppmann"
+      ],
+      "url": "https://doi.org/10.17863/CAM.16244",
+      "source_type": "doctoral_thesis",
+      "version": "August 2015, University of Cambridge",
+      "role": "Classical Schreier-graph proof (Theorem 4.11), normal-subgroup finite-choice lower bound (Proposition 5.13), and historical formulation of the open question (§5.3)."
+    },
+    "FC2026NS": {
+      "title": "Nielsen–Schreier and the axiom of choice over ZF",
+      "url": "https://github.com/frederico-cancado/AC-zoo-results/blob/5de22fd6e142abc5d30b7397398cb6e9c7599b78/articles/2026-12-01-nielsen-schreier/Nielsen-Schreier-and-Choice-preprint.pdf",
+      "version": "Preprint v1, 1 December 2026, pinned commit 5de22fd6e142abc5d30b7397398cb6e9c7599b78",
+      "source_type": "preliminary_research_article",
+      "access": "Complete pinned preprint inspected. Its title page credits preparation with Codex.",
+      "review": "Preprint v1, prepared and checked with Codex. External peer review and publication priority remain unconfirmed.",
+      "role": "ZF reversal from normal-subgroup Nielsen–Schreier to full choice and a per-surjection characterization of a marked free-group kernel."
     }
   },
   "cardinal_well_foundedness_template": {
@@ -8021,6 +8054,63 @@
       "locator": "Proposition 9.1 (ZF + CC), WF_b3^i ⇒ WF_b2^i",
       "proof_note": "Countable choice selects a representative A_n from each nonempty cardinal code κ_n. The descending cardinal sequence becomes a descending set sequence; set-sequence NDS supplies equal consecutive cardinalities. Both premises are required.",
       "base_review": "In standard ZFA with its set of atoms and Scott cardinal codes, CC selects representatives from the same nonempty codes; the rest is the direct set-sequence argument. No permutation-model transfer is used."
+    },
+    {
+      "id": "ac_nielsen_schreier",
+      "kind": "implication",
+      "antecedents": [
+        "ac"
+      ],
+      "consequent": "nielsen_schreier",
+      "base": "ZF",
+      "valid_bases": [
+        "ZF"
+      ],
+      "source": "Kleppmann2015",
+      "source_url": "https://doi.org/10.17863/CAM.16244",
+      "locator": "§4.2, Theorem 4.11",
+      "status": "source_checked",
+      "proof_note": "AC supplies a spanning tree for the Schreier graph of the subgroup. For each edge outside the tree, its positive orientation and the tree paths to and from the basepoint give one loop. The corresponding group elements freely generate the subgroup.",
+      "proof_access": "Classical spanning-tree proof inspected in the cited thesis.",
+      "layer": "standard"
+    },
+    {
+      "id": "nielsen_schreier_finite_choice",
+      "kind": "implication",
+      "antecedents": [
+        "nielsen_schreier"
+      ],
+      "consequent": "ac_finite_fibers",
+      "base": "ZF",
+      "valid_bases": [
+        "ZF"
+      ],
+      "source": "Howard85",
+      "source_url": "https://www.cambridge.org/core/journals/journal-of-symbolic-logic/article/abs/subgroups-of-a-free-group-and-the-axiom-of-choice/96641074372725CDD6D97EAB84287B2A",
+      "locator": "§2 (NS implies choice for sets of finite sets)",
+      "status": "source_checked",
+      "proof_note": "Howard derives a choice function for every set-indexed family of nonempty finite sets from ordinary Nielsen–Schreier. The index set is arbitrary, and the finite cardinalities may vary.",
+      "proof_access": "The implication and its location in §2 are stated in Howard’s published extract.",
+      "layer": "standard"
+    },
+    {
+      "id": "nielsen_schreier_ac",
+      "kind": "implication",
+      "antecedents": [
+        "nielsen_schreier"
+      ],
+      "consequent": "ac",
+      "base": "ZF",
+      "valid_bases": [
+        "ZF"
+      ],
+      "source": "FC2026NS",
+      "source_url": "https://github.com/frederico-cancado/AC-zoo-results/blob/5de22fd6e142abc5d30b7397398cb6e9c7599b78/articles/2026-12-01-nielsen-schreier/Nielsen-Schreier-and-Choice-preprint.pdf",
+      "locator": "pp. 1–2, theorem, marked-kernel construction and weight-one conjugacy lemma",
+      "status": "preliminary",
+      "proof_note": "For a family of nonempty sets, the preprint forms a single normal kernel in a free group with an extra marker. A free basis for the kernel and a homomorphism counting the marker distinguish one cyclically reduced conjugate in each indexed class. Its ambient reduced word determines an element of that index’s set.",
+      "proof_access": "Preprint v1, prepared and checked with Codex. External peer review and publication priority remain unconfirmed.",
+      "layer": "recent"
     }
   ],
   "models": [
@@ -9129,7 +9219,7 @@
     "preprint_statement_checked": "Preprint statement checked"
   },
   "review_policy": "Source checked means the stated relationship was located in the cited source, not independently verified or formally checked. Elementary argument means an expository argument is included, without historical originality or peer-review claims. Recent source-dependent and preliminary records require an explicit research layer.",
-  "updated": "2026-10-15",
+  "updated": "2026-12-01",
   "graph_selection": {
     "selected_on": "2026-10-08",
     "kept_candidate_numbers": [

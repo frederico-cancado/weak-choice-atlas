@@ -23,11 +23,15 @@ Choose Auto, Light or Dark in the header; the theme preference is saved on
 this device. On phones the atlas automatically uses Graph, Principles and
 Details tabs, with touch-sized controls and a list alternative to the graph.
 
-Current edition: 103 statement/family records, 167 relationships, and 19 models.
+Current edition: 103 statement/family records, 170 relationships, and 19 models.
 The catalogue is broader than the initial relationship collection. Missing
 edges mean **not recorded**, not a claim of independence or openness.
 
 The OpenAI model card includes Cançado’s six recorded follow-up results directly in its truth-value table: FB, NDS, finite cardinal antichains and OP hold; OEP and BPI fail. Each follow-up row shows his name, preliminary status and a link to its source, in both the model listing and the full model page. The construction remains attributed to OpenAI.
+
+## Nielsen–Schreier preprint · 1 December 2026
+
+The [article page](https://frederico-cancado.github.io/weak-choice-atlas/articles/nielsen-schreier/) presents a preliminary argument that freeness of every normal subgroup of a free group implies the axiom of choice over ZF. The [Nielsen–Schreier profile with recent research enabled](https://frederico-cancado.github.io/weak-choice-atlas/#principle/nielsen_schreier?theory=ZF&research=1) includes the proposed reverse implication. The standard view records the classical implication from AC and Howard’s finite-choice consequence.
 
 ## Choose your graph
 

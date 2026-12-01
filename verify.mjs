@@ -344,3 +344,15 @@ assert.ok(algebraicSource.version.startsWith('2026-10-15.1'));
 assert.ok(algebraicSource.review.includes('internal AI-assisted mathematical audits'));
 assert.ok(!algebraicRecords.some(record=>record.source_url.includes('/blob/main/')),'Publication evidence must use immutable commit citations.');
 console.log('PASS: algebraic-closure preliminary provenance, pure-ZF witness isolation, joint E/U premises, exact P/T definitions, unproved converses, and citation consistency.');
+
+// The new converse is preliminary. The classical bounds remain available without it.
+const nsId = 'nielsen_schreier';
+const nsClassical = compare(data, 'ac', nsId, 'ZF', false);
+assert.ok(nsClassical.proof);
+assert.ok(compare(data, nsId, 'ac_finite_fibers', 'ZF', false).proof);
+assert.equal(compare(data, nsId, 'ac', 'ZF', false).proof, null);
+const nsReverse = compare(data, nsId, 'ac', 'ZF', true).proof;
+assert.ok(nsReverse?.some(r => r.layer === 'recent' && r.status === 'preliminary'));
+assert.equal(compare(data, nsId, 'ac', 'ZFA', true).proof, null);
+assert.equal(classifyPrinciple(data, node(nsId), 'ZF', true).layer, 'recent');
+assert.equal(classifyPrinciple(data, node(nsId), 'ZF', false).group, 'unresolved');
