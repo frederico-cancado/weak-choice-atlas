@@ -5,46 +5,47 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A preprint by Frederico Cançado on algebraic closures without choice: a pure-ZF model of existence without uniqueness, finite-choice consequences, and finite group torsors.">
   <meta name="author" content="Frederico Cançado">
-  <meta name="theme-color" content="#122b46">
+  <meta name="theme-color" content="#150d20">
   <meta name="citation_title" content="Algebraic closures: existence without uniqueness">
   <meta name="citation_author" content="Cançado, Frederico">
   <meta name="citation_publication_date" content="2026/10/14">
   <meta name="citation_pdf_url" content="https://frederico-cancado.github.io/weak-choice-atlas/articles/algebraic-closures/algebraic_closures.pdf">
   <title>Algebraic closures: existence without uniqueness · Frederico Cançado</title>
-  <script src="../../appearance.js?v=20261014-4"></script>
-  <link rel="stylesheet" href="../../styles.css?v=20261014-4">
+  <script src="../../appearance.js?v=20261202-1"></script>
+  <link rel="stylesheet" href="../../styles.css?v=20261202-1">
   <style>
     .article-shell { max-width: 1160px; margin: 0 auto; padding: 44px 30px 64px; }
     .article-trail { display: flex; flex-wrap: wrap; gap: 8px; color: var(--muted); font-size: .85rem; margin-bottom: 30px; }
+    .article-trail a { display: inline; padding: 0; border: 0; color: var(--accent); font-size: inherit; }
+    .article-trail a:hover { text-decoration: underline; }
     .article-hero { max-width: 890px; }
-    .article-hero h1 { font-size: clamp(2.3rem, 5vw, 3.65rem); line-height: 1.08; letter-spacing: -.025em; margin: 15px 0 22px; max-width: 850px; }
+    .article-hero h1 { font-family: var(--display-font); font-size: clamp(1.75rem, 3.7vw, 2.8rem); font-weight: 400; line-height: 1.18; letter-spacing: 0; margin: 15px 0 22px; max-width: 850px; }
     .article-byline { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 22px; color: var(--muted); font-size: .95rem; }
     .article-byline strong { color: var(--ink); font-weight: 550; }
     .article-lead { font-size: 1.1rem; line-height: 1.65; margin: 25px 0 30px; max-width: 780px; }
     .article-actions { display: flex; flex-wrap: wrap; gap: 11px; margin-bottom: 36px; }
-    .article-button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 12px 19px; border: 1px solid var(--control-border); border-radius: 7px; color: var(--ink); background: var(--surface); font-weight: 550; }
-    .article-button:hover { text-decoration: none; border-color: var(--blue); background: var(--hover); }
-    .article-button.primary { background: var(--blue); color: var(--bg); border-color: var(--blue); }
-    :root:not([data-theme='dark']) .article-button.primary { color: white; }
+    .article-button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; padding: 12px 19px; border: 1px solid var(--control-border); border-radius: 0; color: var(--ink); background: var(--surface); font-weight: 550; }
+    .article-button:hover { text-decoration: none; border-color: var(--accent); background: var(--hover); }
+    .article-button.primary { background: var(--accent); color: var(--bg); border-color: var(--accent); }
     .article-status { margin: 0; max-width: 810px; font-size: .88rem; color: var(--muted); }
     .article-grid { display: grid; grid-template-columns: minmax(0,1fr) 290px; gap: 44px; margin-top: 44px; align-items: start; }
     .article-body, .article-sidebar { min-width: 0; }
     .article-section { margin-bottom: 39px; }
-    .article-section h2 { font-size: 1.65rem; margin-bottom: 18px; }
+    .article-section h2 { font-family: var(--display-font); font-size: 1.5rem; font-weight: 400; line-height: 1.25; padding-bottom: 12px; border-bottom: 1px solid var(--line); margin-bottom: 18px; }
     .article-section h3 { margin-top: 23px; }
     .article-definitions { margin: 0; }
     .article-definition { display: grid; grid-template-columns: 38px minmax(0,1fr); gap: 14px; padding: 16px 0; border-bottom: 1px solid var(--line); }
     .article-definition:first-child { border-top: 1px solid var(--line); }
-    .article-definition dt { font-family: 'Source Serif 4',Georgia,serif; font-size: 1.65rem; color: var(--blue); }
+    .article-definition dt { font-family: 'Source Serif 4',Georgia,serif; font-size: 1.65rem; color: var(--accent); }
     .article-definition dd { margin: 0; }
     .article-definition dd strong { display: block; margin-bottom: 3px; font-weight: 550; }
-    .article-theorem { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--blue); border-radius: 0 9px 9px 0; padding: 22px 23px; margin: 23px 0; }
-    .article-theorem .eyebrow { color: var(--blue); }
+    .article-theorem { background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: 0; padding: 22px 23px; margin: 23px 0; }
+    .article-theorem .eyebrow { color: var(--accent); }
     .article-formula { font-family: 'Source Serif 4',Georgia,serif; font-size: clamp(1.1rem,2.3vw,1.3rem); line-height: 1.65; margin: 14px 0; overflow-wrap: anywhere; }
     .formula-part { display: inline-block; }
     .article-theorem p:last-child { margin-bottom: 0; }
-    .article-sidebar { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 24px; }
-    .article-sidebar h2 { font-size: 1.35rem; margin-bottom: 7px; }
+    .article-sidebar { background: var(--surface); border: 1px solid var(--line); border-radius: 0; padding: 24px; }
+    .article-sidebar h2 { font-family: var(--display-font); font-size: 1.25rem; font-weight: 400; line-height: 1.3; margin-bottom: 7px; }
     .download-list { list-style: none; padding: 0; margin: 16px 0 26px; }
     .download-list li { border-bottom: 1px solid var(--line); padding: 12px 0; }
     .download-list a { display: block; font-weight: 550; }
@@ -55,24 +56,43 @@
     .article-proof strong { font-weight: 550; }
     .article-open { border-top: 1px solid var(--line); padding-top: 21px; }
     .article-sources { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
-    .article-source { border: 1px solid var(--line); border-radius: 8px; padding: 18px; background: var(--surface); min-width: 0; }
+    .article-source { border: 1px solid var(--line); border-radius: 0; padding: 18px; background: var(--surface); min-width: 0; }
     .article-source h3 { margin: 0 0 9px; font-size: .98rem; font-weight: 550; }
     .article-source p { font-size: .83rem; color: var(--muted); margin-bottom: 13px; }
     .article-source .source-links { display: flex; flex-wrap: wrap; gap: 7px 14px; font-size: .8rem; }
     .article-source-wide { grid-column: 1 / -1; }
     .article-citation { font-size: .9rem; border-left: 2px solid var(--line); padding-left: 16px; color: var(--muted); }
     .article-footer { max-width: 1160px; margin: 0 auto; }
-    @media(max-width: 850px) { .article-grid { grid-template-columns: 1fr; gap: 0; } .article-sidebar { order: -1; margin-bottom: 35px; } .download-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 24px; } .article-shell { padding-top: 30px; } }
-    @media(max-width: 540px) { .article-shell { padding: 25px 18px 40px; } .article-hero h1 { font-size: 2.35rem; } .article-sources, .download-list { grid-template-columns: 1fr; } .article-source-wide { grid-column: auto; } .article-grid { margin-top: 30px; } .article-theorem { padding: 19px 17px; } .article-actions .article-button { flex: 1 1 auto; } .article-header { min-height: 78px; padding: 12px 14px; } .article-header nav { display: none; } .article-trail { margin-bottom: 23px; } .article-footer { flex-wrap: wrap; gap: 12px; } }
+    @media(max-width: 1180px) { .article-grid { grid-template-columns: 1fr; gap: 0; } .article-sidebar { order: -1; margin-bottom: 35px; } .download-list { display: grid; grid-template-columns: 1fr 1fr; column-gap: 24px; } .article-shell { padding-top: 30px; } }
+    @media(max-width: 540px) { .article-shell { padding: 25px 18px 40px; } .article-hero h1 { font-size: 1.8rem; } .article-sources, .download-list { grid-template-columns: 1fr; } .article-source-wide { grid-column: auto; } .article-grid { margin-top: 30px; } .article-theorem { padding: 19px 17px; } .article-actions .article-button { flex: 1 1 auto; } .article-trail { margin-bottom: 23px; } .article-footer { flex-wrap: wrap; gap: 12px; } }
   </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to article</a>
-  <header class="site-header article-header">
-    <a class="brand" href="../../#explore"><span class="brand-mark" aria-hidden="true">⋈</span><span>Weak Choice <strong>Atlas</strong></span></a>
-    <nav aria-label="Main navigation"><a href="../../#explore">Explore</a><a href="../../#research">Research</a><a href="../../#sources">Sources</a></nav>
-    <label class="theme-control"><span>Theme</span><select id="theme-select" aria-label="Color theme"><option value="auto">Auto</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
-  </header>
+  <div class="mobile-header">
+    <a class="mobile-brand" href="../../#explore">Weak Choice Atlas</a>
+    <button class="menu-toggle" type="button" aria-controls="site-sidebar" aria-expanded="false">Menu</button>
+  </div>
+  <button class="nav-scrim" type="button" aria-label="Close navigation" tabindex="-1" hidden></button>
+  <div class="site-layout">
+    <header class="site-sidebar" id="site-sidebar" aria-label="Atlas navigation">
+      <button class="menu-close" type="button" aria-label="Close navigation">×</button>
+      <a class="brand" href="../../#explore"><span class="brand-mark" aria-hidden="true">⋈</span>Weak Choice Atlas</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="../../#explore">Explore</a>
+        <a href="../../#principles">Principles</a>
+        <a href="../../#models">Models</a>
+        <a href="../../#sources">Sources</a>
+        <a href="../../#research" aria-current="location">Research</a>
+        <a href="../../#about">About</a>
+      </nav>
+      <label class="theme-control"><span>Theme</span><select id="theme-select" aria-label="Color theme"><option value="auto">Auto</option><option value="light">Light</option><option value="dark">Dark</option></select></label>
+      <div class="sidebar-links">
+        <a href="https://homepages.dcc.ufmg.br/~frederico.cancado/">Personal homepage</a>
+        <a href="https://github.com/frederico-cancado/AC-zoo-results" target="_blank" rel="noopener">Research notes</a>
+      </div>
+    </header>
+    <div class="site-content">
   <main id="main" class="article-shell" tabindex="-1">
     <div class="article-trail"><a href="../../#research">Research articles</a><span aria-hidden="true">/</span><span>Algebraic closures</span></div>
     <article>
@@ -148,6 +168,8 @@
       </div>
     </article>
   </main>
-  <footer class="article-footer"><span>A project by <strong>Frederico Cançado</strong></span><a href="../../#research">More research</a><a href="../../#explore">Return to the atlas</a></footer>
+  <footer class="site-footer article-footer"><span>A project by <strong>Frederico Cançado</strong></span><a href="../../#research">More research</a><a href="../../#explore">Return to the atlas</a></footer>
+    </div>
+  </div>
 </body>
 </html>
