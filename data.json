@@ -1649,13 +1649,13 @@
       "id": "vector_basis_fixed_field",
       "name": "Fixed-field basis principle",
       "category": "algebra",
-      "definition": "Every vector space over a specified field F has a basis.",
+      "definition": "B(F) := every vector space over the fixed commutative field F has a Hamel basis. Assume 0 ≠ 1 in F.",
       "base_theory": "ZF",
       "howard_rubin_reference": "",
       "status": "parameterized_family",
-      "notes": "Do not import the all-field equivalence or basis-extension variants.",
+      "notes": "The field stays fixed as the vector space varies. A Hamel basis gives a unique finite linear expansion of each vector. Howard also studied the stronger requirement of extracting a basis from a prescribed spanning set.",
       "definition_review": "Checked against the cited definition catalogue or source; parameterized entries are editorial templates.",
-      "relation_review": "No implication/nonimplication edge audited in this catalogue; anchor classification is provided only where explicitly marked.",
+      "relation_review": "AC gives a basis by Zorn’s lemma. The ZF research layer records a proposed converse in a preprint awaiting external review.",
       "source_locators": {},
       "node_kind": "parameterized_template",
       "catalogue_status": "draft_inventory",
@@ -1664,6 +1664,10 @@
         {
           "source_id": "Howard07",
           "locator": ""
+        },
+        {
+          "source_id": "MORILLON2009",
+          "locator": "§1.1, pp. 421–422, definition of B(K) and Question 1"
         }
       ],
       "ac_classification": {
@@ -1682,7 +1686,18 @@
           }
         ]
       },
-      "graph_visibility": "hidden"
+      "graph_visibility": "hidden",
+      "history": "Morillon asked in 2009 whether the basis principle for a specified field implies AC, with the rationals and the two-element field as examples. In 2026, Tran raised the question in a workshop discussion of categoricity without choice.",
+      "history_evidence": [
+        {
+          "source_id": "MORILLON2009",
+          "locator": "§1.1, Question 1, p. 422"
+        },
+        {
+          "source_id": "TRAN2026FIXEDFIELD",
+          "locator": "§6, Problem 6.1, workshop of June 2026"
+        }
+      ]
     },
     {
       "id": "algebraic_closure",
@@ -4448,6 +4463,19 @@
       ],
       "url": "https://cmuc.karlin.mff.cuni.cz/pdf/cmuc0903/moril.pdf",
       "role": "Implications for basis and linear-form principles over a fixed field, including choice for pairs over the two-element field."
+    },
+    "FC2026FIXEDFIELD": {
+      "title": "Bases over one fixed field and the axiom of choice",
+      "url": "https://frederico-cancado.github.io/weak-choice-atlas/articles/fixed-field-bases/fixed-field-bases.pdf",
+      "version": "Preprint of 7 December 2026",
+      "source_type": "preliminary_research_article",
+      "role": "Proposed implication from B(F) to AC for each fixed field F in pure ZF.",
+      "review": "The manuscript credits AI assistance. Independent mathematical review is pending."
+    },
+    "TRAN2026FIXEDFIELD": {
+      "title": "Open Problems in Mathematical Logic",
+      "url": "https://arxiv.org/html/2608.26628v2#S6.Thmproblem1",
+      "role": "Chieu-Minh Tran’s contribution, §6, asks about choice for vector spaces over a fixed field in the context of categoricity."
     }
   },
   "cardinal_well_foundedness_template": {
@@ -8451,6 +8479,55 @@
       "status": "source_checked",
       "proof_note": "At the same fixed rank α, invert the given injection on its image and send all other inputs to one fixed member of the nonempty target.",
       "proof_access": "Cited author manuscript and proof inspected"
+    },
+    {
+      "id": "ac_vector_basis_fixed_field",
+      "kind": "implication",
+      "antecedents": [
+        "ac"
+      ],
+      "consequent": "vector_basis_fixed_field",
+      "base": "ZF",
+      "valid_bases": [
+        "ZF"
+      ],
+      "layer": "standard",
+      "source": "Blass84",
+      "source_url": "https://sites.lsa.umich.edu/ablass/wp-content/uploads/sites/1471/2025/10/bases-AC.pdf",
+      "locator": "p. 31, basis theorem. The elementary implication for a fixed field follows by Zorn’s lemma.",
+      "status": "elementary_argument",
+      "proof_note": "Order the linearly independent subsets of the given space by inclusion. The union of a chain is linearly independent, so Zorn’s lemma gives a maximal independent set. It spans the space because any vector outside its span could be adjoined.",
+      "proof_access": "The preceding argument gives the forward implication for any specified field."
+    },
+    {
+      "id": "vector_basis_fixed_field_ac",
+      "kind": "implication",
+      "antecedents": [
+        "vector_basis_fixed_field"
+      ],
+      "consequent": "ac",
+      "base": "ZF",
+      "valid_bases": [
+        "ZF"
+      ],
+      "layer": "recent",
+      "source": "FC2026FIXEDFIELD",
+      "source_url": "https://frederico-cancado.github.io/weak-choice-atlas/articles/fixed-field-bases/fixed-field-bases.pdf",
+      "locator": "Theorem, p. 1. Sections 1–4, pp. 1–5.",
+      "status": "preliminary",
+      "proof_note": "The preprint fixes the field throughout. It constructs sections for surjections whose domains embed into the power set of an ordinal. It then applies those sections to well-order every ordinal power set and uses the cumulative hierarchy of pure sets to derive AC.",
+      "proof_access": "Preprint awaiting external mathematical review. Its last step uses pure ZF.",
+      "supporting_sources": [
+        {
+          "source": "MORILLON2009",
+          "locator": "Question 1, p. 422, asks about the fixed-field converse, including the rationals and the two-element field."
+        },
+        {
+          "source": "FC2026FIXEDFIELD",
+          "source_url": "https://github.com/frederico-cancado/AC-zoo-results/blob/main/articles/2026-12-07-fixed-field-bases/fixed-field-bases.pdf",
+          "locator": "PDF on GitHub, with manuscript version history."
+        }
+      ]
     }
   ],
   "models": [
@@ -9579,7 +9656,7 @@
     "preprint_statement_checked": "Preprint statement checked"
   },
   "review_policy": "Source checked means the stated relationship was located in the cited source, not independently verified or formally checked. Elementary argument means an expository argument is included, without historical originality or peer-review claims. Recent source-dependent and preliminary records require an explicit research layer.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-07",
   "graph_selection": {
     "selected_on": "2026-10-08",
     "kept_candidate_numbers": [
