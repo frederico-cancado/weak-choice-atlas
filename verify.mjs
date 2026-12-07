@@ -153,6 +153,18 @@ for(const id of ['ac','wo','zorn','mc','cardinal_trichotomy','cardinal_square','
 for(const removed of ['csb','ordinal_trichotomy','finite_index_choice','finite_hall'])assert.ok(!ids.has(removed));
 assert.ok(!data.principles.some(n=>/ZF_theorem|theorem of ZF/.test(n.status)));
 assert.equal(classifyPrinciple(data,node('ac_finite_fibers')).group,'weaker');
+const omegaMultipleChoice = compare(data, 'omega_mc', 'ac', 'ZF', false);
+assert.equal(classifyPrinciple(data, node('omega_mc'), 'ZF', false).group, 'weaker');
+assert.equal(omegaMultipleChoice.proof, null);
+assert.ok(omegaMultipleChoice.witnesses.some(w => w.model.id === 'cohen_pincus_omega1'));
+assert.equal(compare(data, 'omega_mc', 'ac_omega', 'ZF', false).proof, null, 'The cited countable-choice implications require a second hypothesis.');
+assert.equal(compare(data, 'omega_mc', 'ac', 'ZFA', false).witnesses.length, 0, 'The cited witness is a ZF model.');
+for (const id of ['ac_kappa', 'dc_kappa', 'dc_below_kappa', 'w_lambda', 'w_lambda_star']) {
+  assert.equal(classifyPrinciple(data, node(id), 'ZF', false).group, 'weaker', id);
+}
+for (const id of ['svc_seed', 'svc_plus_seed', 'kwp_alpha', 'kwp_alpha_star', 'vector_basis_fixed_field']) {
+  assert.equal(classifyPrinciple(data, node(id), 'ZF', false).kind, 'parameter_dependent', id);
+}
 assert.equal(classifyPrinciple(data,node('op')).group,'weaker');
 assert.equal(classifyPrinciple(data,node('oep')).group,'weaker');
 assert.equal(classifyPrinciple(data,node('pp')).group,'weaker');

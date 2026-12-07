@@ -23,7 +23,7 @@ Choose Auto, Light or Dark in the header; the theme preference is saved on
 this device. On phones the atlas automatically uses Graph, Principles and
 Details tabs, with touch-sized controls and a list alternative to the graph.
 
-Current edition: 103 statement/family records, 170 relationships, and 19 models.
+Current edition: 103 statement/family records, 176 relationships, and 20 models.
 The catalogue is broader than the initial relationship collection. Missing
 edges mean **not recorded**, not a claim of independence or openness.
 
@@ -63,7 +63,7 @@ The AC-equivalence catalogue includes the maximal antichain principle, Kuratowsk
 
 ## Catalogue groups and graph scope
 
-The catalogue separates **equivalent to AC**, **known not equivalent to AC**, and **unresolved / to verify**. These are ZF classifications. The last group explicitly distinguishes a documented open question, a parameter-dependent family, and a record that the atlas has not yet classified. Cited preprint-supported classifications remain visibly marked even when recent graph arrows are hidden.
+The catalogue separates **equivalent to AC**, **known not equivalent to AC**, and **unresolved / to verify**. These are ZF classifications. The last group distinguishes parameter cases, documented open questions, and comparisons still needing a citation. Open a principle for the cases already known. Use All relationships for proof paths, or open an individual graph arrow for its citation. Sources links to the Howard–Rubin book, form catalogue, and original implication matrix. Cited preprint-supported classifications remain visibly marked even when recent graph arrows are hidden.
 
 AC equivalents have standalone pages with hypotheses and proof references. AC is included by default as a graph reference; other equivalents can be enabled in the graph settings. The reasoning records are retained for comparison and citation. The earlier 11 retained candidates remain in default graph navigation. Other retained entries remain outside default topic selection, but every catalogue entry can be selected explicitly. Retained item 10, choice for linearly orderable index sets, remains in the AC-equivalence catalogue. DC on the reals has been removed at the maintainer’s request.
 

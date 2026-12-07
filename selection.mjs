@@ -1,4 +1,4 @@
-import {graphSlice,classifyPrinciple} from './classification.mjs?v=20261014-4';
+import {graphSlice,classifyPrinciple} from './classification.mjs?v=20261207-1';
 import {closure,modelFacts} from './engine.mjs?v=20261014-4';
 
 // Remove an implication only when the remaining displayed records prove it.

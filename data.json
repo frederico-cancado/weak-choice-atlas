@@ -172,11 +172,11 @@
       "id": "ac_kappa",
       "name": "Choice for kappa indexed families",
       "category": "choice",
-      "definition": "C(kappa,all), for an infinite well-ordered cardinal kappa.",
+      "definition": "Every κ-indexed family of nonempty sets admits a choice function.",
       "base_theory": "ZF",
       "howard_rubin_reference": "86(alpha)",
       "status": "parameterized_family",
-      "notes": "Record whether the source uses exact size kappa or at most kappa.",
+      "notes": "For infinite well-ordered κ, padding a smaller family gives the equivalent at-most-κ version. At κ = ω this is ordinary countable choice.",
       "definition_review": "Checked against the cited definition catalogue or source; parameterized entries are editorial templates.",
       "relation_review": "No implication/nonimplication edge audited in this catalogue; anchor classification is provided only where explicitly marked.",
       "source_locators": {
@@ -191,7 +191,33 @@
           "locator": "Form 86(alpha)"
         }
       ],
-      "graph_visibility": "hidden"
+      "graph_visibility": "hidden",
+      "ac_classification": {
+        "kind": "weaker",
+        "base": "ZF",
+        "layer": "standard",
+        "label": "Fixed instances do not imply AC",
+        "source": "HS25higher",
+        "source_url": "https://arxiv.org/html/2510.14821v1",
+        "source_title": "The ordering principle and higher dependent choice (2025), arXiv v1",
+        "locator": "Introduction and Theorems 13 and 25",
+        "note": "For any fixed infinite well-ordered cardinal, choose a larger regular cutoff in the Holy–Schilhan construction. The fixed cardinal is preserved and the model has dependent choice below the cutoff while AC fails. Jech’s Theorem 8.1(b) gives DC_κ ⇒ AC_κ. Choice for all well-ordered index sets (AC_WO) likewise need not imply AC, by Theorem 8.9.",
+        "supporting_sources": [
+          {
+            "url": "https://gwern.net/doc/math/1973-jech-theaxiomofchoice.pdf",
+            "title": "Thomas Jech (1973), The Axiom of Choice",
+            "locator": "§8.1, Theorem 8.1(a)–(d), and §8.2, Theorem 8.9"
+          },
+          {
+            "url": "https://academic.calliope.mx/files/papers/2412.13785.pdf",
+            "title": "Local reflections of choice",
+            "locator": "Proposition 3.2, a reflection under SVC(S)"
+          }
+        ]
+      },
+      "parameters": {
+        "κ": "fixed infinite well-ordered cardinal"
+      }
     },
     {
       "id": "ac_wo_index",
@@ -613,7 +639,7 @@
       "base_theory": "ZF",
       "howard_rubin_reference": "87(alpha)",
       "status": "parameterized_family",
-      "notes": "kappa is an infinite well-ordered cardinal; store the precise tree/history convention.",
+      "notes": "Here closure means that a strictly increasing chain of order type less than κ has an upper bound in the tree. At κ = ω this is ordinary dependent choice.",
       "definition_review": "Checked against the cited definition catalogue or source; parameterized entries are editorial templates.",
       "relation_review": "No implication/nonimplication edge audited in this catalogue; anchor classification is provided only where explicitly marked.",
       "source_locators": {},
@@ -623,10 +649,31 @@
       "definition_evidence": [
         {
           "source_id": "HS25higher",
-          "locator": ""
+          "locator": "§1, tree formulation of DC_κ and equivalence of DC_ω with DC"
         }
       ],
-      "graph_visibility": "hidden"
+      "graph_visibility": "hidden",
+      "ac_classification": {
+        "kind": "weaker",
+        "base": "ZF",
+        "layer": "standard",
+        "label": "Fixed instances do not imply AC",
+        "source": "HS25higher",
+        "source_url": "https://arxiv.org/html/2510.14821v1",
+        "source_title": "The ordering principle and higher dependent choice (2025), arXiv v1",
+        "locator": "Introduction and Theorems 13 and 25",
+        "note": "For any fixed infinite well-ordered cardinal, choose a larger regular cutoff in the Holy–Schilhan construction. The fixed cardinal is preserved and the model has dependent choice below the cutoff while AC fails. In contrast, DC_κ for all infinite well-ordered κ is equivalent to AC by Jech’s Theorem 8.1(c).",
+        "supporting_sources": [
+          {
+            "url": "https://gwern.net/doc/math/1973-jech-theaxiomofchoice.pdf",
+            "title": "Thomas Jech (1973), The Axiom of Choice",
+            "locator": "§8.1, Theorem 8.1(a)–(d), and §8.2, Theorem 8.9"
+          }
+        ]
+      },
+      "parameters": {
+        "κ": "fixed infinite well-ordered cardinal"
+      }
     },
     {
       "id": "dc_below_kappa",
@@ -636,7 +683,7 @@
       "base_theory": "ZF",
       "howard_rubin_reference": "",
       "status": "parameterized_family",
-      "notes": "Do not identify this with DC_kappa.",
+      "notes": "The cutoff is a fixed infinite well-ordered cardinal. The comparison with DC at the cutoff depends on the cases below.",
       "definition_review": "Checked against the cited definition catalogue or source; parameterized entries are editorial templates.",
       "relation_review": "No implication/nonimplication edge audited in this catalogue; anchor classification is provided only where explicitly marked.",
       "source_locators": {},
@@ -646,10 +693,31 @@
       "definition_evidence": [
         {
           "source_id": "HS25higher",
-          "locator": ""
+          "locator": "§1, definition of DC below an uncountable cutoff"
         }
       ],
-      "graph_visibility": "hidden"
+      "graph_visibility": "hidden",
+      "ac_classification": {
+        "kind": "weaker",
+        "base": "ZF",
+        "layer": "standard",
+        "label": "Fixed instances do not imply AC",
+        "source": "HS25higher",
+        "source_url": "https://arxiv.org/html/2510.14821v1",
+        "source_title": "The ordering principle and higher dependent choice (2025), arXiv v1",
+        "locator": "Introduction and Theorems 13 and 25",
+        "note": "Holy–Schilhan construct ZF models where DC below a regular uncountable κ holds and DC_κ fails. At κ = ω the below-κ statement is vacuous. At an infinite successor cardinal μ⁺ it is equivalent to DC_μ by monotonicity, and at singular κ it is equivalent to DC_κ by Jech’s Theorem 8.1(d). Any fixed instance can hold while AC fails.",
+        "supporting_sources": [
+          {
+            "url": "https://gwern.net/doc/math/1973-jech-theaxiomofchoice.pdf",
+            "title": "Thomas Jech (1973), The Axiom of Choice",
+            "locator": "§8.1, Theorem 8.1(a)–(d), and §8.2, Theorem 8.9"
+          }
+        ]
+      },
+      "parameters": {
+        "κ": "fixed infinite well-ordered cardinal"
+      }
     },
     {
       "id": "partial_omega_n",
@@ -811,17 +879,28 @@
       "base_theory": "ZF",
       "howard_rubin_reference": "76",
       "status": "candidate",
-      "notes": "Do not abbreviate ambiguously as countable multiple choice; that often means CMC.",
+      "notes": "The family may have any index set. CMC instead selects nonempty finite subsets from countably many sets.",
       "definition_review": "Checked against the cited definition catalogue or source; parameterized entries are editorial templates.",
-      "relation_review": "No implication/nonimplication edge audited in this catalogue; anchor classification is provided only where explicitly marked.",
+      "relation_review": "The cited ZF model separates this form from AC. The recorded joint implications retain both hypotheses.",
       "source_locators": {},
       "node_kind": "specific_statement",
-      "catalogue_status": "draft_inventory",
-      "aliases": [],
+      "catalogue_status": "reviewed_entry",
+      "aliases": [
+        "ω-MC",
+        "omega-MC"
+      ],
       "definition_evidence": [
         {
-          "source_id": "Metric03",
-          "locator": ""
+          "source_id": "HR",
+          "locator": "Form 76"
+        },
+        {
+          "source_id": "HOWARDKRR1998UNIONS",
+          "locator": "Original source credited in Form 76"
+        },
+        {
+          "source_id": "GUTIERRES2004",
+          "locator": "Definition 3.2, p. 7"
         }
       ],
       "graph_visibility": "hidden"
@@ -1591,10 +1670,17 @@
         "kind": "parameter_dependent",
         "base": "ZF",
         "source": "Howard07",
-        "locator": "Fixed-field formulation",
-        "note": "A specified field F is part of the statement; the universally quantified all-fields equivalence cannot be imported.",
+        "locator": "Publisher abstract, statements for the two-element field and for spanning sets",
+        "note": "The field F is fixed. For F = 𝔽₂, Morillon proves that the existence of a basis for every space over F implies choice for arbitrary families of pairs. The theorem that bases for spaces over all fields imply AC uses a different quantifier. The stronger statement that every spanning set contains a basis also has a separate proof.",
         "source_url": "https://doi.org/10.1002/malq.200610043",
-        "source_title": "Paul Howard (2007), Bases, spanning sets, and the axiom of choice"
+        "source_title": "Paul Howard (2007), Bases, spanning sets, and the axiom of choice",
+        "supporting_sources": [
+          {
+            "url": "https://cmuc.karlin.mff.cuni.cz/pdf/cmuc0903/moril.pdf",
+            "title": "Linear forms and axioms of choice",
+            "locator": "Abstract and §1.2–1.3, B(𝔽₂) ⇒ D(𝔽₂), and §4 for choice for pairs"
+          }
+        ]
       },
       "graph_visibility": "hidden"
     },
@@ -2453,7 +2539,30 @@
       "definition_review": "Source access and qualifications are recorded in the source bibliography; this is a planning entry.",
       "relation_review": "See separate relation drafts; no automatic graph admission.",
       "howard_rubin_reference": "",
-      "graph_visibility": "hidden"
+      "graph_visibility": "hidden",
+      "ac_classification": {
+        "kind": "weaker",
+        "base": "ZF",
+        "layer": "standard",
+        "label": "Fixed instances do not imply AC",
+        "source": "HS25higher",
+        "source_url": "https://arxiv.org/html/2510.14821v1",
+        "source_title": "The ordering principle and higher dependent choice (2025), arXiv v1",
+        "locator": "Introduction and Theorems 13 and 25",
+        "note": "For any fixed infinite well-ordered cardinal, choose a larger regular cutoff in the Holy–Schilhan construction. The fixed cardinal is preserved and the model has dependent choice below the cutoff while AC fails. Jech’s Theorem 8.1(b) gives DC_λ ⇒ W_λ. At λ = ω this is Dedekind infinitude for all infinite sets. Requiring W_λ for all infinite well-ordered λ is equivalent to AC.",
+        "supporting_sources": [
+          {
+            "url": "https://gwern.net/doc/math/1973-jech-theaxiomofchoice.pdf",
+            "title": "Thomas Jech (1973), The Axiom of Choice",
+            "locator": "§8.1, Theorem 8.1(a)–(d), and §8.2, Theorem 8.9"
+          },
+          {
+            "url": "https://academic.calliope.mx/files/papers/2412.13785.pdf",
+            "title": "Local reflections of choice",
+            "locator": "§3.5 and Proposition 3.10, reflection under SVC⁺(S)"
+          }
+        ]
+      }
     },
     {
       "id": "w_lambda_star",
@@ -2478,7 +2587,30 @@
       "definition_review": "Source access and qualifications are recorded in the source bibliography; this is a planning entry.",
       "relation_review": "See separate relation drafts; no automatic graph admission.",
       "howard_rubin_reference": "",
-      "graph_visibility": "hidden"
+      "graph_visibility": "hidden",
+      "ac_classification": {
+        "kind": "weaker",
+        "base": "ZF",
+        "layer": "standard",
+        "label": "Fixed instances do not imply AC",
+        "source": "HS25higher",
+        "source_url": "https://arxiv.org/html/2510.14821v1",
+        "source_title": "The ordering principle and higher dependent choice (2025), arXiv v1",
+        "locator": "Introduction and Theorems 13 and 25",
+        "note": "For any fixed infinite well-ordered cardinal, choose a larger regular cutoff in the Holy–Schilhan construction. The fixed cardinal is preserved and the model has dependent choice below the cutoff while AC fails. At the same λ, each injection between nonempty sets yields a reverse surjection, so W_λ implies W*_λ. At λ = ω this is the assertion that every infinite set surjects onto ω. The scheme for all infinite well-ordered λ implies AC by testing each nonempty set against the larger of ω and its Lindenbaum number.",
+        "supporting_sources": [
+          {
+            "url": "https://gwern.net/doc/math/1973-jech-theaxiomofchoice.pdf",
+            "title": "Thomas Jech (1973), The Axiom of Choice",
+            "locator": "§8.1, Theorem 8.1(a)–(d), and §8.2, Theorem 8.9"
+          },
+          {
+            "url": "https://academic.calliope.mx/files/papers/2412.13785.pdf",
+            "title": "Local reflections of choice",
+            "locator": "§2 and §3.5, Proposition 3.11 (reflection under SVC⁺(S))"
+          }
+        ]
+      }
     },
     {
       "id": "df_finite",
@@ -2621,7 +2753,24 @@
       "hypotheses": [
         "The seed S is nonempty and stays fixed throughout the statement.",
         "The classification may depend on S: for a nonempty well-orderable seed, this principle implies AC."
-      ]
+      ],
+      "ac_classification": {
+        "kind": "parameter_dependent",
+        "base": "ZF",
+        "layer": "standard",
+        "source": "RS2025",
+        "source_url": "https://academic.calliope.mx/files/papers/2412.13785.pdf",
+        "source_title": "Local reflections of choice",
+        "locator": "Introduction and §2.1",
+        "note": "For a fixed nonempty well-orderable seed S, SVC⁺(S) is equivalent to AC: each S×η is well-orderable. OpenAI’s model satisfies SVC⁺(A) while AC fails, for its particular non-well-orderable seed A.",
+        "supporting_sources": [
+          {
+            "url": "https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-Partition-Principle-does-not-imply-Choice-September-24-2026/partition-principle-without-choice.pdf",
+            "title": "The Partition Principle does not imply Choice",
+            "locator": "Propositions 3.6 and 3.8, Remark 7.2"
+          }
+        ]
+      }
     },
     {
       "id": "kwp_alpha",
@@ -2646,7 +2795,24 @@
       "definition_review": "Source access and qualifications are recorded in the source bibliography; this is a planning entry.",
       "relation_review": "See separate relation drafts; no automatic graph admission.",
       "howard_rubin_reference": "",
-      "graph_visibility": "hidden"
+      "graph_visibility": "hidden",
+      "ac_classification": {
+        "kind": "parameter_dependent",
+        "base": "ZF",
+        "layer": "standard",
+        "source": "KS2024",
+        "source_url": "https://arxiv.org/html/2409.07352v2",
+        "source_title": "Intermediate models and Kinna–Wagner Principles",
+        "locator": "Definition 3.1, Proposition 3.2 and §4.1, paragraph after Proposition 4.1",
+        "note": "At α = 0 this is equivalent to AC, since an injection into an ordinal well-orders the set and a surjection from an ordinal gives a well-order by its least preimages. For every α > 0 the first Cohen model satisfies this principle while AC fails. It satisfies KWP₁, higher power-set stages contain the first stage, and the injection form implies the surjection form.",
+        "supporting_sources": [
+          {
+            "url": "https://arxiv.org/html/2504.02744v1#S1",
+            "title": "Holy–Schilhan, The ordering principle and dependent choice",
+            "locator": "Introduction, failure of AC in the basic Cohen model"
+          }
+        ]
+      }
     },
     {
       "id": "kwp_alpha_star",
@@ -2671,7 +2837,24 @@
       "definition_review": "Source access and qualifications are recorded in the source bibliography; this is a planning entry.",
       "relation_review": "See separate relation drafts; no automatic graph admission.",
       "howard_rubin_reference": "",
-      "graph_visibility": "hidden"
+      "graph_visibility": "hidden",
+      "ac_classification": {
+        "kind": "parameter_dependent",
+        "base": "ZF",
+        "layer": "standard",
+        "source": "KS2024",
+        "source_url": "https://arxiv.org/html/2409.07352v2",
+        "source_title": "Intermediate models and Kinna–Wagner Principles",
+        "locator": "Definition 3.1, Proposition 3.2 and §4.1, paragraph after Proposition 4.1",
+        "note": "At α = 0 this is equivalent to AC, since an injection into an ordinal well-orders the set and a surjection from an ordinal gives a well-order by its least preimages. For every α > 0 the first Cohen model satisfies this principle while AC fails. It satisfies KWP₁, higher power-set stages contain the first stage, and the injection form implies the surjection form.",
+        "supporting_sources": [
+          {
+            "url": "https://arxiv.org/html/2504.02744v1#S1",
+            "title": "Holy–Schilhan, The ordering principle and dependent choice",
+            "locator": "Introduction, failure of AC in the basic Cohen model"
+          }
+        ]
+      }
     },
     {
       "id": "kwp",
@@ -4236,6 +4419,35 @@
       "access": "Complete pinned preprint inspected. Its title page credits preparation with Codex.",
       "review": "Preprint v1, prepared and checked with Codex. External peer review and publication priority remain unconfirmed.",
       "role": "ZF reversal from normal-subgroup Nielsen–Schreier to full choice and a per-surjection characterization of a marked free-group kernel."
+    },
+    "GUTIERRES2004": {
+      "title": "On first and second countable spaces and the axiom of choice",
+      "authors": [
+        "Gonçalo Gutierres"
+      ],
+      "url": "https://www.mat.uc.pt/preprints/ps/p0310.pdf",
+      "source_type": "author manuscript",
+      "role": "Definition and ZF strength of countable-subset multiple choice, including conjunctions with countable choice and countable union principles."
+    },
+    "HOWARDKRR1998UNIONS": {
+      "title": "Disjoint Unions of Topological Spaces and Choice",
+      "authors": [
+        "Paul Howard",
+        "Kyriakos Keremedis",
+        "Herman Rubin",
+        "Jean E. Rubin"
+      ],
+      "url": "https://doi.org/10.1002/malq.19980440408",
+      "source_type": "journal article",
+      "role": "Source credited for Form 76 in Howard–Rubin."
+    },
+    "MORILLON2009": {
+      "title": "Linear forms and axioms of choice",
+      "authors": [
+        "Marianne Morillon"
+      ],
+      "url": "https://cmuc.karlin.mff.cuni.cz/pdf/cmuc0903/moril.pdf",
+      "role": "Implications for basis and linear-form principles over a fixed field, including choice for pairs over the two-element field."
     }
   },
   "cardinal_well_foundedness_template": {
@@ -8111,6 +8323,134 @@
       "proof_note": "For a family of nonempty sets, the preprint forms a single normal kernel in a free group with an extra marker. A free basis for the kernel and a homomorphism counting the marker distinguish one cyclically reduced conjugate in each indexed class. Its ambient reduced word determines an element of that index’s set.",
       "proof_access": "Preprint v1, prepared and checked with Codex. External peer review and publication priority remain unconfirmed.",
       "layer": "recent"
+    },
+    {
+      "id": "ac_omega_mc",
+      "kind": "implication",
+      "antecedents": [
+        "ac"
+      ],
+      "consequent": "omega_mc",
+      "base": "ZF",
+      "valid_bases": [
+        "ZF",
+        "ZFA"
+      ],
+      "layer": "standard",
+      "source": "ELEMENTARY",
+      "source_url": null,
+      "locator": "Proof note",
+      "status": "elementary_argument",
+      "proof_note": "Apply AC to the family and take the singleton of each selected element.",
+      "proof_access": "Elementary argument included"
+    },
+    {
+      "id": "omega_mc_not_ac",
+      "kind": "nonimplication",
+      "antecedents": [
+        "omega_mc"
+      ],
+      "consequent": "ac",
+      "base": "ZF",
+      "valid_bases": [
+        "ZF"
+      ],
+      "layer": "standard",
+      "source": "GUTIERRES2004",
+      "source_url": "https://www.mat.uc.pt/preprints/ps/p0310.pdf",
+      "locator": "After Theorem 3.5, p. 8, citing Howard–Rubin model M1(⟨ω₁⟩)",
+      "status": "source_checked",
+      "proof_note": "Gutierres reports that ω-MC and countable choice hold together while AC fails in the Cohen–Pincus model M1(⟨ω₁⟩). This also separates ω-MC alone from AC.",
+      "proof_access": "Source inspected for the separation and its model reference",
+      "model": "cohen_pincus_omega1",
+      "assumptions": "Relative consistency via the cited Cohen–Pincus model",
+      "consistency_assumption": "Relative consistency via the cited Cohen–Pincus model",
+      "supporting_sources": [
+        {
+          "source": "HOWARDKRR1998UNIONS",
+          "locator": "Earlier source for Form 76",
+          "source_url": "https://doi.org/10.1002/malq.19980440408"
+        }
+      ]
+    },
+    {
+      "id": "omega_mc_countable_choice_countable_cc",
+      "kind": "implication",
+      "antecedents": [
+        "omega_mc",
+        "ac_omega_countable"
+      ],
+      "consequent": "ac_omega",
+      "base": "ZF",
+      "valid_bases": [
+        "ZF"
+      ],
+      "layer": "standard",
+      "source": "GUTIERRES2004",
+      "source_url": "https://www.mat.uc.pt/preprints/ps/p0310.pdf",
+      "locator": "Theorem 3.5, (iii) ⇒ (i), pp. 7–8",
+      "status": "source_checked",
+      "proof_note": "Apply ω-MC to the given countable family and then apply countable choice for countable sets to the resulting family of nonempty at-most-countable subsets.",
+      "proof_access": "Cited author manuscript and proof inspected"
+    },
+    {
+      "id": "omega_mc_cuc_cc",
+      "kind": "implication",
+      "antecedents": [
+        "omega_mc",
+        "cuc"
+      ],
+      "consequent": "ac_omega",
+      "base": "ZF",
+      "valid_bases": [
+        "ZF"
+      ],
+      "layer": "standard",
+      "source": "GUTIERRES2004",
+      "source_url": "https://www.mat.uc.pt/preprints/ps/p0310.pdf",
+      "locator": "Theorem 3.5, (ii) and (i), pp. 7–8",
+      "status": "source_checked",
+      "proof_note": "Apply ω-MC to the countable family. The union of the selected subsets is at most countable by CUC. Fix one injection of that union into ω and take the least-coded element of each subset.",
+      "proof_access": "Cited author manuscript and proof inspected"
+    },
+    {
+      "id": "ac_svc_plus_fixed_seed",
+      "kind": "implication",
+      "antecedents": [
+        "ac"
+      ],
+      "consequent": "svc_plus_seed",
+      "base": "ZF",
+      "valid_bases": [
+        "ZF",
+        "ZFA"
+      ],
+      "layer": "standard",
+      "source": "ELEMENTARY",
+      "source_url": null,
+      "locator": "Proof note",
+      "status": "elementary_argument",
+      "proof_note": "For the fixed nonempty seed S, choose one s in S. Under AC, any X is in bijection with an ordinal η. Pair s with the ordinal code for each element to obtain an injection X→S×η.",
+      "proof_access": "Elementary argument included"
+    },
+    {
+      "id": "kwp_alpha_kwp_alpha_star",
+      "kind": "implication",
+      "antecedents": [
+        "kwp_alpha"
+      ],
+      "consequent": "kwp_alpha_star",
+      "base": "ZF",
+      "valid_bases": [
+        "ZF"
+      ],
+      "layer": "standard",
+      "source": "KS2024",
+      "source_url": "https://arxiv.org/html/2409.07352v2",
+      "locator": "Definition 3.1 and Proposition 3.2(1)",
+      "status": "source_checked",
+      "proof_note": "At the same fixed rank α, invert the given injection on its image and send all other inputs to one fixed member of the nonempty target.",
+      "proof_access": "Cited author manuscript and proof inspected"
     }
   ],
   "models": [
@@ -9209,6 +9549,26 @@
           "proof_note": "Each entry of a full-extension following sequence is represented by a countable deciding antichain of HS member subnames of one fixed carrier. Countable completeness of 𝓕 and stabilizers of finite conditions support the resulting sequence name."
         }
       ]
+    },
+    {
+      "id": "cohen_pincus_omega1",
+      "name": "Cohen–Pincus model M1(⟨ω₁⟩)",
+      "base": "ZF",
+      "assumptions": "Relative consistency via the cited Cohen–Pincus model",
+      "true_ids": [
+        "omega_mc",
+        "ac_omega"
+      ],
+      "false_ids": [
+        "ac"
+      ],
+      "source": "GUTIERRES2004",
+      "source_url": "https://www.mat.uc.pt/preprints/ps/p0310.pdf",
+      "locator": "After Theorem 3.5, p. 8, citing Howard–Rubin model M1(⟨ω₁⟩)",
+      "status": "source_checked",
+      "layer": "standard",
+      "description": "Gutierres identifies this pure ZF model as a witness to countable-subset multiple choice and countable choice together with failure of full choice.",
+      "review": "The separation is stated in the cited paper. The model construction itself is referenced through Howard–Rubin."
     }
   ],
   "status_labels": {
